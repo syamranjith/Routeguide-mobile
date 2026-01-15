@@ -1,0 +1,63 @@
+{
+  "expo": {
+    "name": "RouteGuide",
+    "slug": "routeguide-mobile",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "dark",
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#1a1a2e"
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.routeguide.app",
+      "infoPlist": {
+        "NSLocationWhenInUseUsageDescription": "RouteGuide needs your location for turn-by-turn navigation and hazard detection.",
+        "NSLocationAlwaysUsageDescription": "RouteGuide needs your location in the background to provide continuous navigation guidance.",
+        "NSCameraUsageDescription": "RouteGuide uses your camera to detect hazards like steps, obstacles, and road conditions.",
+        "NSMicrophoneUsageDescription": "RouteGuide uses your microphone for voice commands and hands-free destination input.",
+        "NSSpeechRecognitionUsageDescription": "RouteGuide uses speech recognition to understand your voice commands.",
+        "NSMotionUsageDescription": "RouteGuide uses motion sensors to detect steps and slopes for safer navigation."
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#1a1a2e"
+      },
+      "package": "com.routeguide.app",
+      "permissions": [
+        "ACCESS_FINE_LOCATION",
+        "ACCESS_COARSE_LOCATION",
+        "ACCESS_BACKGROUND_LOCATION",
+        "CAMERA",
+        "RECORD_AUDIO",
+        "VIBRATE",
+        "ACTIVITY_RECOGNITION"
+      ]
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      [
+        "expo-location",
+        {
+          "locationAlwaysAndWhenInUsePermission": "Allow RouteGuide to use your location for navigation and hazard detection."
+        }
+      ],
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "Allow RouteGuide to access your camera for hazard detection."
+        }
+      ]
+    ]
+  }
+}
